@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-reddit-10",
+    "title": "r/altcoin Research & Discovery",
+    "platform": "Reddit",
+    "category": "Altcoin Alpha",
+    "memberCount": "240,000+ members",
+    "description": "Discussions on emerging alternative cryptocurrencies, consensus mechanisms, and multi-chain ecosystem developments.",
+    "joinUrl": "https://www.reddit.com/r/altcoin/",
+    "tags": [
+      "altcoin",
+      "alpha",
+      "crypto",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-reddit-9",
     "title": "r/CryptoMarkets Technical Analysis",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -910,24 +929,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-reddit-10",
-    "title": "r/altcoin Research & Discovery",
-    "platform": "Reddit",
-    "category": "Altcoin Alpha",
-    "memberCount": "240,000+ members",
-    "description": "Discussions on emerging alternative cryptocurrencies, consensus mechanisms, and multi-chain ecosystem developments.",
-    "joinUrl": "https://www.reddit.com/r/altcoin/",
-    "tags": [
-      "altcoin",
-      "alpha",
-      "crypto",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-reddit-11",
