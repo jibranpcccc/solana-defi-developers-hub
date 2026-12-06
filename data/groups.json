@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-reddit-13",
+    "title": "r/SatoshiStreetBets High-Beta Alpha",
+    "platform": "Reddit",
+    "category": "Trading & Alpha",
+    "memberCount": "720,000+ members",
+    "description": "High-risk trading discussions, decentralized token strategies, breakout momentum calls, and community token analysis.",
+    "joinUrl": "https://www.reddit.com/r/SatoshiStreetBets/",
+    "tags": [
+      "satoshistreetbets",
+      "trading",
+      "momentum",
+      "crypto"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-reddit-12",
     "title": "r/deficryptos Deep Strategy Forum",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -967,24 +986,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-reddit-13",
-    "title": "r/SatoshiStreetBets High-Beta Alpha",
-    "platform": "Reddit",
-    "category": "Trading & Alpha",
-    "memberCount": "720,000+ members",
-    "description": "High-risk trading discussions, decentralized token strategies, breakout momentum calls, and community token analysis.",
-    "joinUrl": "https://www.reddit.com/r/SatoshiStreetBets/",
-    "tags": [
-      "satoshistreetbets",
-      "trading",
-      "momentum",
-      "crypto"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-discord-14",
