@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-discord-14",
+    "title": "Solana Developer Discord Server",
+    "platform": "Discord",
+    "category": "Solana Development",
+    "memberCount": "95,000+ members",
+    "description": "Official developer server for building on Solana, Anchor framework, RPC infrastructure, and validator operations.",
+    "joinUrl": "https://discord.gg/solana",
+    "tags": [
+      "solana",
+      "discord",
+      "developers",
+      "validators"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-reddit-13",
     "title": "r/SatoshiStreetBets High-Beta Alpha",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -986,24 +1005,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-discord-14",
-    "title": "Solana Developer Discord Server",
-    "platform": "Discord",
-    "category": "Solana Development",
-    "memberCount": "95,000+ members",
-    "description": "Official developer server for building on Solana, Anchor framework, RPC infrastructure, and validator operations.",
-    "joinUrl": "https://discord.gg/solana",
-    "tags": [
-      "solana",
-      "discord",
-      "developers",
-      "validators"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-discord-15",

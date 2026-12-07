@@ -4,10 +4,17 @@
     <title>Solana DeFi &amp; Rust Developers Hub</title>
     <link>https://solana-defi-developers-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:35:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:02:34 GMT</lastBuildDate>
     <atom:link href="https://solana-defi-developers-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Solana Developer Discord Server (Discord)</title>
+      <link>https://discord.gg/solana</link>
+      <guid isPermaLink="false">https://solana-defi-developers-hub.vercel.app/#solana-defi-rust-developers-hub-discord-14-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:02:34 GMT</pubDate>
+      <description>Newly verified community added to Solana DeFi &amp; Rust Developers Hub: Official developer server for building on Solana, Anchor framework, RPC infrastructure, and validator operations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/SatoshiStreetBets High-Beta Alpha (Reddit)</title>
       <link>https://www.reddit.com/r/SatoshiStreetBets/</link>
       <guid isPermaLink="false">https://solana-defi-developers-hub.vercel.app/#solana-defi-rust-developers-hub-reddit-13-2026-12-06</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://solana-defi-developers-hub.vercel.app/#solana-defi-developers-hub-forum-20261027-1-2026-11-03</guid>
       <pubDate>Tue, 03 Nov 2026 06:02:28 GMT</pubDate>
-      <description>Newly verified community added to Solana DeFi &amp; Rust Developers Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://solana-defi-developers-hub.vercel.app/#solana-defi-developers-hub-forum-20261027-1-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 06:02:24 GMT</pubDate>
       <description>Newly verified community added to Solana DeFi &amp; Rust Developers Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
