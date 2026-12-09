@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-discord-16",
+    "title": "Jupiter Exchange Discord Community",
+    "platform": "Discord",
+    "category": "Solana Trading",
+    "memberCount": "80,000+ members",
+    "description": "Official real-time community for Jupiter users, perpetual traders, developer APIs, and ecosystem governance.",
+    "joinUrl": "https://discord.gg/jup",
+    "tags": [
+      "jupiter",
+      "discord",
+      "trading",
+      "dex"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-discord-15",
     "title": "Raydium Protocol Discord Server",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-discord-16",
-    "title": "Jupiter Exchange Discord Community",
-    "platform": "Discord",
-    "category": "Solana Trading",
-    "memberCount": "80,000+ members",
-    "description": "Official real-time community for Jupiter users, perpetual traders, developer APIs, and ecosystem governance.",
-    "joinUrl": "https://discord.gg/jup",
-    "tags": [
-      "jupiter",
-      "discord",
-      "trading",
-      "dex"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-discord-17",
