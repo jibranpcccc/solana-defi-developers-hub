@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-discord-17",
+    "title": "DexScreener Official Discord",
+    "platform": "Discord",
+    "category": "DEX Analytics",
+    "memberCount": "45,000+ members",
+    "description": "Official community for DexScreener users, multi-chain chart alerts, API integrations, and token analytics.",
+    "joinUrl": "https://t.me/dexscreener",
+    "tags": [
+      "dexscreener",
+      "discord",
+      "charts",
+      "analytics"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-discord-16",
     "title": "Jupiter Exchange Discord Community",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1045,24 +1064,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "solana-defi-rust-developers-hub-discord-17",
-    "title": "DexScreener Official Discord",
-    "platform": "Discord",
-    "category": "DEX Analytics",
-    "memberCount": "45,000+ members",
-    "description": "Official community for DexScreener users, multi-chain chart alerts, API integrations, and token analytics.",
-    "joinUrl": "https://t.me/dexscreener",
-    "tags": [
-      "dexscreener",
-      "discord",
-      "charts",
-      "analytics"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "solana-defi-rust-developers-hub-discord-18",
     "title": "Phantom Wallet Community Discord",
     "platform": "Discord",
@@ -1147,24 +1148,6 @@
       "telegram",
       "dex",
       "updates"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-telegram-23",
-    "title": "DexScreener Alerts Telegram",
-    "platform": "Telegram",
-    "category": "DEX Alerts",
-    "memberCount": "85,000+ members",
-    "description": "Automated price alert bot and news channel covering high-volume pair creations and liquidity surges.",
-    "joinUrl": "https://t.me/dexscreener",
-    "tags": [
-      "dexscreener",
-      "telegram",
-      "alerts",
-      "trading"
     ],
     "verified": true,
     "featured": false,
