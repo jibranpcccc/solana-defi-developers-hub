@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-discord-18",
+    "title": "Phantom Wallet Community Discord",
+    "platform": "Discord",
+    "category": "Web3 Wallets",
+    "memberCount": "120,000+ members",
+    "description": "Community Discord for Phantom wallet users, multi-chain dApp integration, security best practices, and release alerts.",
+    "joinUrl": "https://discord.gg/phantom",
+    "tags": [
+      "phantom",
+      "wallet",
+      "solana",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-discord-17",
     "title": "DexScreener Official Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1062,24 +1081,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-discord-18",
-    "title": "Phantom Wallet Community Discord",
-    "platform": "Discord",
-    "category": "Web3 Wallets",
-    "memberCount": "120,000+ members",
-    "description": "Community Discord for Phantom wallet users, multi-chain dApp integration, security best practices, and release alerts.",
-    "joinUrl": "https://discord.gg/phantom",
-    "tags": [
-      "phantom",
-      "wallet",
-      "solana",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-discord-19",
