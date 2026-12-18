@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-discord-19",
+    "title": "Orca DEX Community Discord",
+    "platform": "Discord",
+    "category": "Solana DeFi",
+    "memberCount": "40,000+ members",
+    "description": "Community for Orca whirlpool liquidity providers, Whirlpools SDK developers, and token swap optimization.",
+    "joinUrl": "https://discord.gg/orca",
+    "tags": [
+      "orca",
+      "whirlpools",
+      "dex",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-discord-18",
     "title": "Phantom Wallet Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-discord-19",
-    "title": "Orca DEX Community Discord",
-    "platform": "Discord",
-    "category": "Solana DeFi",
-    "memberCount": "40,000+ members",
-    "description": "Community for Orca whirlpool liquidity providers, Whirlpools SDK developers, and token swap optimization.",
-    "joinUrl": "https://discord.gg/orca",
-    "tags": [
-      "orca",
-      "whirlpools",
-      "dex",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-telegram-20",
