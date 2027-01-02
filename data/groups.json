@@ -1,5 +1,24 @@
 [
   {
+    "id": "solana-defi-rust-developers-hub-reddit-27",
+    "title": "r/ethtrader Market Discussion",
+    "platform": "Reddit",
+    "category": "Ethereum Trading",
+    "memberCount": "2,400,000+ members",
+    "description": "Ethereum trading sentiment, DeFi market reports, gas optimization strategies, and cross-chain ecosystem analysis.",
+    "joinUrl": "https://www.reddit.com/r/ethtrader/",
+    "tags": [
+      "ethtrader",
+      "ethereum",
+      "trading",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "solana-defi-rust-developers-hub-telegram-26",
     "title": "CoinMarketCap Fast Alerts Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1214,24 +1233,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solana-defi-rust-developers-hub-reddit-27",
-    "title": "r/ethtrader Market Discussion",
-    "platform": "Reddit",
-    "category": "Ethereum Trading",
-    "memberCount": "2,400,000+ members",
-    "description": "Ethereum trading sentiment, DeFi market reports, gas optimization strategies, and cross-chain ecosystem analysis.",
-    "joinUrl": "https://www.reddit.com/r/ethtrader/",
-    "tags": [
-      "ethtrader",
-      "ethereum",
-      "trading",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solana-defi-rust-developers-hub-reddit-28",
